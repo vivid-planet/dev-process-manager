@@ -65,7 +65,7 @@
         "@types/node": "^24.19.4",
         "@types/pidusage": "^2.0.5",
         "@types/wait-on": "^5.3.4",
-        "eslint": "^9.39.5",
+        "eslint": "^10.16.0",
         "husky": "^9.1.7",
         "lint-staged": "^17.6.3",
         "npm-run-all2": "^9.1.0",
